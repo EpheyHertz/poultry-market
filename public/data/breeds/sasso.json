@@ -1,0 +1,30 @@
+{
+  "breedName": "Sasso",
+  "category": "dual_purpose",
+  "datasetStatus": "research_partial",
+  "housingSystem": "study-specific",
+  "sources": [
+    {
+      "id": "sasso-poultry-supplier",
+      "title": "SASSO poultry strains",
+      "url": "https://www.sasso-poultry.com/",
+      "publicationYear": null,
+      "version": "supplier description",
+      "region": "International"
+    },
+    {
+      "id": "sasso-nigerian-study-pmc7810232",
+      "title": "Nigerian study including Sasso birds",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7810232/",
+      "publicationYear": null,
+      "version": "peer-reviewed article",
+      "region": "Nigeria"
+    }
+  ],
+  "measurements": [],
+  "missingMeasurements": [
+    "Specific Sasso strain and numerical table require confirmation; strain must not be generalized."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}

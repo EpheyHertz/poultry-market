@@ -1,0 +1,64 @@
+{
+  "breedName": "Kenbro",
+  "category": "dual_purpose",
+  "datasetStatus": "supplier_summary_with_trial",
+  "housingSystem": "study-specific",
+  "sources": [
+    {
+      "id": "kenbro-supplier",
+      "title": "Kenchic Kenbro dual-purpose chicken",
+      "url": "https://www.kenchic.com/kenbro/",
+      "publicationYear": null,
+      "version": "supplier description",
+      "region": "Kenya"
+    },
+    {
+      "id": "kenbro-feeding-trial-2017",
+      "title": "Kenbro feeding trial",
+      "url": "https://www.ijrdo.org/index.php/er/article/view/381",
+      "publicationYear": 2017,
+      "version": "journal article",
+      "region": "Kenya"
+    }
+  ],
+  "measurements": [
+    {
+      "ageDays": null,
+      "ageWeeks": 10,
+      "name": "sale_consumption_period",
+      "value": {
+        "minimum": 10,
+        "maximum": 14
+      },
+      "unit": "weeks",
+      "basis": "supplier reported range",
+      "sexCategory": "as-hatched",
+      "sourceId": "kenbro-supplier",
+      "publicationYear": null,
+      "sourceVersion": "supplier description",
+      "housingSystem": "not specified",
+      "region": "Kenya",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": null,
+      "ageWeeks": 25,
+      "name": "onset_of_laying",
+      "value": 25,
+      "unit": "weeks",
+      "basis": "supplier reported approximate onset",
+      "sexCategory": "hens",
+      "sourceId": "kenbro-supplier",
+      "publicationYear": null,
+      "sourceVersion": "supplier description",
+      "housingSystem": "not specified",
+      "region": "Kenya",
+      "verificationStatus": "verified"
+    }
+  ],
+  "missingMeasurements": [
+    "Complete feed-trial observations require table-by-table verification."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}

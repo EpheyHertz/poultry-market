@@ -1,0 +1,30 @@
+{
+  "breedName": "Kuroiler",
+  "category": "dual_purpose",
+  "datasetStatus": "research_separate_studies",
+  "housingSystem": "study-specific",
+  "sources": [
+    {
+      "id": "kuroiler-nigerian-study-pmc7810232",
+      "title": "Nigerian study of crossbred chickens including Kuroiler",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7810232/",
+      "publicationYear": null,
+      "version": "peer-reviewed article",
+      "region": "Nigeria"
+    },
+    {
+      "id": "kuroiler-malawi-pubmed-41364381",
+      "title": "Malawi Kuroiler feed intake and FCR study",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41364381/",
+      "publicationYear": null,
+      "version": "PubMed record",
+      "region": "Malawi"
+    }
+  ],
+  "measurements": [],
+  "missingMeasurements": [
+    "Nigerian body-weight-by-sex/age table and Malawi feed intake/FCR table must remain separate and require manual extraction."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}

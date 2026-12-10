@@ -1,0 +1,147 @@
+{
+  "audit": [
+    {
+      "breedName": "ISA Brown",
+      "sourceDocument": "ISA Brown EU cage product guide",
+      "measurementCount": 495,
+      "ageCoverage": "1–100 weeks",
+      "measurementCategories": "rearing, laying, egg, feed, livability, body weight",
+      "dataConfidence": "high",
+      "missingMeasurements": "none",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "Hy-Line Brown",
+      "sourceDocument": "Hy-Line Brown Jan 2024 performance guide",
+      "measurementCount": 85,
+      "ageCoverage": "1–100 weeks",
+      "measurementCategories": "rearing, laying, egg mass, mortality, body weight, feed, water",
+      "dataConfidence": "high",
+      "missingMeasurements": "weekly FCR source summary only",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "Lohmann Brown Classic",
+      "sourceDocument": "Lohmann Brown-Classic cage management guide",
+      "measurementCount": 412,
+      "ageCoverage": "19–95 weeks",
+      "measurementCategories": "laying, egg weight, cumulative eggs",
+      "dataConfidence": "high",
+      "missingMeasurements": "daily/cumulative feed table pending verification",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "Ross 308 AP",
+      "sourceDocument": "Ross 308 AP 2022 objectives",
+      "measurementCount": 302,
+      "ageCoverage": "0–56 days",
+      "measurementCategories": "weight, daily gain, average daily gain, intake, FCR by sex category",
+      "dataConfidence": "high",
+      "missingMeasurements": "none",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "Cobb 500",
+      "sourceDocument": "Cobb 500 2022 supplement",
+      "measurementCount": 925,
+      "ageCoverage": "0–56 days",
+      "measurementCategories": "weight, daily gain, average daily gain, intake, FCR by sex category",
+      "dataConfidence": "high",
+      "missingMeasurements": "none",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "Arbor Acres Plus",
+      "sourceDocument": "Arbor Acres Plus 2022 objectives",
+      "measurementCount": 302,
+      "ageCoverage": "0–56 days",
+      "measurementCategories": "weight, daily gain, average daily gain, intake, FCR by sex category",
+      "dataConfidence": "high",
+      "missingMeasurements": "none",
+      "supportsAutomaticFeedCalculations": "yes",
+      "farmerEnteredValuesRequired": "no"
+    },
+    {
+      "breedName": "KC1",
+      "sourceDocument": "Egerton proceedings and MMUST 2026 study",
+      "measurementCount": 0,
+      "ageCoverage": "source-dependent",
+      "measurementCategories": "no complete table accepted",
+      "dataConfidence": "low",
+      "missingMeasurements": "growth, feed, egg and FCR tables require manual extraction",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "KC2",
+      "sourceDocument": "Egerton proceedings",
+      "measurementCount": 0,
+      "ageCoverage": "source-dependent",
+      "measurementCategories": "no complete KC2 table accepted",
+      "dataConfidence": "low",
+      "missingMeasurements": "numerical KC2 feed data unavailable",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "KC3",
+      "sourceDocument": "MMUST 2026 study and KALRO launch report",
+      "measurementCount": 1,
+      "ageCoverage": "annual target",
+      "measurementCategories": "egg target",
+      "dataConfidence": "medium/preliminary",
+      "missingMeasurements": "hatch-to-18-week numerical table",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "Kenbro",
+      "sourceDocument": "Kenchic supplier and 2017 trial",
+      "measurementCount": 2,
+      "ageCoverage": "10–25 weeks",
+      "measurementCategories": "sale period and laying onset",
+      "dataConfidence": "medium",
+      "missingMeasurements": "complete feeding-trial growth curve",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "Kuroiler",
+      "sourceDocument": "Nigeria and Malawi studies",
+      "measurementCount": 0,
+      "ageCoverage": "separate studies",
+      "measurementCategories": "body weight, feed intake and FCR in separate studies",
+      "dataConfidence": "medium",
+      "missingMeasurements": "source table extraction",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "Sasso",
+      "sourceDocument": "Supplier and Nigerian study",
+      "measurementCount": 0,
+      "ageCoverage": "study-specific",
+      "measurementCategories": "strain-specific observations only",
+      "dataConfidence": "medium",
+      "missingMeasurements": "strain identity and numerical tables",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    },
+    {
+      "breedName": "Rainbow Rooster",
+      "sourceDocument": "none supplied",
+      "measurementCount": 0,
+      "ageCoverage": "none",
+      "measurementCategories": "none",
+      "dataConfidence": "none",
+      "missingMeasurements": "all growth, feed, mortality and egg measurements",
+      "supportsAutomaticFeedCalculations": "no",
+      "farmerEnteredValuesRequired": "yes"
+    }
+  ]
+}

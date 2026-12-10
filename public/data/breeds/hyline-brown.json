@@ -1,0 +1,1502 @@
+{
+  "breedName": "Hy-Line Brown",
+  "category": "commercial_layer",
+  "datasetStatus": "official_data_available",
+  "housingSystem": "international standards",
+  "sources": [
+    {
+      "id": "hy-line-brown-jan-2024",
+      "title": "Hy-Line Brown Commercial Layers International Standards",
+      "url": "https://www.hylinesa.co.za/sitepad-data/uploads/2025/04/HL-Brown-Commercial-Layers-Jan-2024.pdf",
+      "publicationYear": 2024,
+      "version": "January 2024",
+      "region": "International"
+    }
+  ],
+  "measurements": [
+    {
+      "ageDays": 7,
+      "ageWeeks": 1,
+      "name": "cumulative_mortality",
+      "value": 0.4,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 7,
+      "ageWeeks": 1,
+      "name": "body_weight",
+      "value": {
+        "minimum": 70,
+        "maximum": 80
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 7,
+      "ageWeeks": 1,
+      "name": "water_intake",
+      "value": {
+        "minimum": 18,
+        "maximum": 28
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 7,
+      "ageWeeks": 1,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 12,
+        "maximum": 14
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 7,
+      "ageWeeks": 1,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 84,
+        "maximum": 98
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 14,
+      "ageWeeks": 2,
+      "name": "cumulative_mortality",
+      "value": 0.55,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 14,
+      "ageWeeks": 2,
+      "name": "body_weight",
+      "value": {
+        "minimum": 115,
+        "maximum": 145
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 14,
+      "ageWeeks": 2,
+      "name": "water_intake",
+      "value": {
+        "minimum": 25,
+        "maximum": 42
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 14,
+      "ageWeeks": 2,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 17,
+        "maximum": 21
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 14,
+      "ageWeeks": 2,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 201,
+        "maximum": 244
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 21,
+      "ageWeeks": 3,
+      "name": "cumulative_mortality",
+      "value": 0.65,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 21,
+      "ageWeeks": 3,
+      "name": "body_weight",
+      "value": {
+        "minimum": 190,
+        "maximum": 220
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 21,
+      "ageWeeks": 3,
+      "name": "water_intake",
+      "value": {
+        "minimum": 30,
+        "maximum": 50
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 21,
+      "ageWeeks": 3,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 20,
+        "maximum": 25
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 21,
+      "ageWeeks": 3,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 343,
+        "maximum": 418
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 28,
+      "ageWeeks": 4,
+      "name": "cumulative_mortality",
+      "value": 0.75,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 28,
+      "ageWeeks": 4,
+      "name": "body_weight",
+      "value": {
+        "minimum": 270,
+        "maximum": 320
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 28,
+      "ageWeeks": 4,
+      "name": "water_intake",
+      "value": {
+        "minimum": 37,
+        "maximum": 60
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 28,
+      "ageWeeks": 4,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 25,
+        "maximum": 30
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 28,
+      "ageWeeks": 4,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 515,
+        "maximum": 627
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 35,
+      "ageWeeks": 5,
+      "name": "cumulative_mortality",
+      "value": 0.85,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 35,
+      "ageWeeks": 5,
+      "name": "body_weight",
+      "value": {
+        "minimum": 360,
+        "maximum": 420
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 35,
+      "ageWeeks": 5,
+      "name": "water_intake",
+      "value": {
+        "minimum": 43,
+        "maximum": 73
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 35,
+      "ageWeeks": 5,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 29,
+        "maximum": 36
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 35,
+      "ageWeeks": 5,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 717,
+        "maximum": 883
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 42,
+      "ageWeeks": 6,
+      "name": "cumulative_mortality",
+      "value": 0.95,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 42,
+      "ageWeeks": 6,
+      "name": "body_weight",
+      "value": {
+        "minimum": 470,
+        "maximum": 520
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 42,
+      "ageWeeks": 6,
+      "name": "water_intake",
+      "value": {
+        "minimum": 52,
+        "maximum": 89
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 42,
+      "ageWeeks": 6,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 35,
+        "maximum": 44
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 42,
+      "ageWeeks": 6,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 960,
+        "maximum": 1193
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 49,
+      "ageWeeks": 7,
+      "name": "cumulative_mortality",
+      "value": 1.05,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 49,
+      "ageWeeks": 7,
+      "name": "body_weight",
+      "value": {
+        "minimum": 570,
+        "maximum": 640
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 49,
+      "ageWeeks": 7,
+      "name": "water_intake",
+      "value": {
+        "minimum": 62,
+        "maximum": 98
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 49,
+      "ageWeeks": 7,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 41,
+        "maximum": 49
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 49,
+      "ageWeeks": 7,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 1249,
+        "maximum": 1537
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 56,
+      "ageWeeks": 8,
+      "name": "cumulative_mortality",
+      "value": 1.15,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 56,
+      "ageWeeks": 8,
+      "name": "body_weight",
+      "value": {
+        "minimum": 680,
+        "maximum": 760
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 56,
+      "ageWeeks": 8,
+      "name": "water_intake",
+      "value": {
+        "minimum": 71,
+        "maximum": 112
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 56,
+      "ageWeeks": 8,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 47,
+        "maximum": 56
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 56,
+      "ageWeeks": 8,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 1580,
+        "maximum": 1929
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 63,
+      "ageWeeks": 9,
+      "name": "cumulative_mortality",
+      "value": 1.25,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 63,
+      "ageWeeks": 9,
+      "name": "body_weight",
+      "value": {
+        "minimum": 780,
+        "maximum": 880
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 63,
+      "ageWeeks": 9,
+      "name": "water_intake",
+      "value": {
+        "minimum": 78,
+        "maximum": 122
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 63,
+      "ageWeeks": 9,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 52,
+        "maximum": 61
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 63,
+      "ageWeeks": 9,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 1943,
+        "maximum": 2355
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 70,
+      "ageWeeks": 10,
+      "name": "cumulative_mortality",
+      "value": 1.35,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 70,
+      "ageWeeks": 10,
+      "name": "body_weight",
+      "value": {
+        "minimum": 885,
+        "maximum": 995
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 70,
+      "ageWeeks": 10,
+      "name": "water_intake",
+      "value": {
+        "minimum": 84,
+        "maximum": 129
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 70,
+      "ageWeeks": 10,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 56,
+        "maximum": 64
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 70,
+      "ageWeeks": 10,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 2334,
+        "maximum": 2806
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 77,
+      "ageWeeks": 11,
+      "name": "cumulative_mortality",
+      "value": 1.45,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 77,
+      "ageWeeks": 11,
+      "name": "body_weight",
+      "value": {
+        "minimum": 995,
+        "maximum": 1105
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 77,
+      "ageWeeks": 11,
+      "name": "water_intake",
+      "value": {
+        "minimum": 90,
+        "maximum": 137
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 77,
+      "ageWeeks": 11,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 60,
+        "maximum": 69
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 77,
+      "ageWeeks": 11,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 2754,
+        "maximum": 3287
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 84,
+      "ageWeeks": 12,
+      "name": "cumulative_mortality",
+      "value": 1.55,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 84,
+      "ageWeeks": 12,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1095,
+        "maximum": 1205
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 84,
+      "ageWeeks": 12,
+      "name": "water_intake",
+      "value": {
+        "minimum": 93,
+        "maximum": 144
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 84,
+      "ageWeeks": 12,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 62,
+        "maximum": 72
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 84,
+      "ageWeeks": 12,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 3189,
+        "maximum": 3791
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 91,
+      "ageWeeks": 13,
+      "name": "cumulative_mortality",
+      "value": 1.63,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 91,
+      "ageWeeks": 13,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1175,
+        "maximum": 1295
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 91,
+      "ageWeeks": 13,
+      "name": "water_intake",
+      "value": {
+        "minimum": 96,
+        "maximum": 148
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 91,
+      "ageWeeks": 13,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 64,
+        "maximum": 74
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 91,
+      "ageWeeks": 13,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 3637,
+        "maximum": 4308
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 98,
+      "ageWeeks": 14,
+      "name": "cumulative_mortality",
+      "value": 1.7,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 98,
+      "ageWeeks": 14,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1265,
+        "maximum": 1365
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 98,
+      "ageWeeks": 14,
+      "name": "water_intake",
+      "value": {
+        "minimum": 99,
+        "maximum": 154
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 98,
+      "ageWeeks": 14,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 66,
+        "maximum": 77
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 98,
+      "ageWeeks": 14,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 4099,
+        "maximum": 4845
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 105,
+      "ageWeeks": 15,
+      "name": "cumulative_mortality",
+      "value": 1.78,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 105,
+      "ageWeeks": 15,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1345,
+        "maximum": 1445
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 105,
+      "ageWeeks": 15,
+      "name": "water_intake",
+      "value": {
+        "minimum": 102,
+        "maximum": 158
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 105,
+      "ageWeeks": 15,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 68,
+        "maximum": 79
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 105,
+      "ageWeeks": 15,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 4575,
+        "maximum": 5399
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 112,
+      "ageWeeks": 16,
+      "name": "cumulative_mortality",
+      "value": 1.85,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 112,
+      "ageWeeks": 16,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1410,
+        "maximum": 1510
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 112,
+      "ageWeeks": 16,
+      "name": "water_intake",
+      "value": {
+        "minimum": 105,
+        "maximum": 164
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 112,
+      "ageWeeks": 16,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 70,
+        "maximum": 82
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 112,
+      "ageWeeks": 16,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 5066,
+        "maximum": 5973
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 119,
+      "ageWeeks": 17,
+      "name": "cumulative_mortality",
+      "value": 2,
+      "unit": "%",
+      "basis": "cumulative",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 119,
+      "ageWeeks": 17,
+      "name": "body_weight",
+      "value": {
+        "minimum": 1485,
+        "maximum": 1590
+      },
+      "unit": "g",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 119,
+      "ageWeeks": 17,
+      "name": "water_intake",
+      "value": {
+        "minimum": 108,
+        "maximum": 170
+      },
+      "unit": "ml/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 119,
+      "ageWeeks": 17,
+      "name": "daily_feed_intake",
+      "value": {
+        "minimum": 72,
+        "maximum": 85
+      },
+      "unit": "g/bird/day",
+      "basis": "range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    },
+    {
+      "ageDays": 119,
+      "ageWeeks": 17,
+      "name": "cumulative_feed_intake",
+      "value": {
+        "minimum": 5570,
+        "maximum": 6568
+      },
+      "unit": "g/bird",
+      "basis": "cumulative range",
+      "sexCategory": "mixed",
+      "sourceId": "hy-line-brown-jan-2024",
+      "publicationYear": 2024,
+      "sourceVersion": "January 2024",
+      "housingSystem": "international standards",
+      "region": "International",
+      "verificationStatus": "verified"
+    }
+  ],
+  "missingMeasurements": [
+    "FCR by weekly age table where not supplied; summary FCR intervals retained in source summary"
+  ],
+  "farmerEnteredValuesRequired": false,
+  "automaticFeedCalculationSupported": true
+}

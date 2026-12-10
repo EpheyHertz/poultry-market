@@ -1,0 +1,57 @@
+{
+  "breedName": "KC3",
+  "category": "improved_indigenous",
+  "datasetStatus": "research_partial",
+  "housingSystem": "study-specific",
+  "sources": [
+    {
+      "id": "mmust-kc3-2026",
+      "title": "MMUST improved chicken study",
+      "url": "https://journals.mmust.ac.ke/index.php/aset/article/view/139",
+      "publicationYear": 2026,
+      "version": "article 139",
+      "region": "Kenya"
+    },
+    {
+      "id": "mmust-kc1-kc3-2026",
+      "title": "MMUST improved chicken growth and feed study",
+      "url": "https://journals.mmust.ac.ke/index.php/aset/article/download/139/57/1440",
+      "publicationYear": 2026,
+      "version": "article 139 PDF",
+      "region": "Kenya"
+    },
+    {
+      "id": "kenya-news-kalro-improved-breeds",
+      "title": "KALRO unveils improved chicken breeds",
+      "url": "https://www.kenyanews.go.ke/kalro-unveils-improved-chicken-breeds/",
+      "publicationYear": null,
+      "version": "launch report",
+      "region": "Kenya"
+    }
+  ],
+  "measurements": [
+    {
+      "ageDays": null,
+      "ageWeeks": null,
+      "name": "annual_egg_target",
+      "value": {
+        "minimum": 220,
+        "maximum": 280
+      },
+      "unit": "eggs/year",
+      "basis": "preliminary reported target; not a guaranteed curve",
+      "sexCategory": "hens",
+      "sourceId": "kenya-news-kalro-improved-breeds",
+      "publicationYear": null,
+      "sourceVersion": "launch report",
+      "housingSystem": "not specified",
+      "region": "Kenya",
+      "verificationStatus": "preliminary"
+    }
+  ],
+  "missingMeasurements": [
+    "Complete 2026 hatch-to-18-week numerical table requires manual verification."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}

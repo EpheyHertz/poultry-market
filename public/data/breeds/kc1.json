@@ -1,0 +1,30 @@
+{
+  "breedName": "KC1",
+  "category": "improved_indigenous",
+  "datasetStatus": "research_partial",
+  "housingSystem": "study-specific",
+  "sources": [
+    {
+      "id": "egerton-kc1-kc2-unknown",
+      "title": "Egerton/KALRO KC1 and KC2 research proceedings",
+      "url": "https://conferences.egerton.ac.ke/index.php/euc/issue/download/1/3",
+      "publicationYear": null,
+      "version": "conference proceedings",
+      "region": "Kenya"
+    },
+    {
+      "id": "mmust-kc1-kc3-2026",
+      "title": "MMUST improved chicken growth and feed study",
+      "url": "https://journals.mmust.ac.ke/index.php/aset/article/download/139/57/1440",
+      "publicationYear": 2026,
+      "version": "article 139 PDF",
+      "region": "Kenya"
+    }
+  ],
+  "measurements": [],
+  "missingMeasurements": [
+    "Published numerical tables could not be auto-reconciled without a manual table-by-table verification; no measurements were fabricated."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}

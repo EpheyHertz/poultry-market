@@ -1,0 +1,13 @@
+{
+  "breedName": "Rainbow Rooster",
+  "category": "dual_purpose",
+  "datasetStatus": "custom_input_required",
+  "housingSystem": "study-specific",
+  "sources": [],
+  "measurements": [],
+  "missingMeasurements": [
+    "No verified source measurements supplied."
+  ],
+  "farmerEnteredValuesRequired": true,
+  "automaticFeedCalculationSupported": false
+}
