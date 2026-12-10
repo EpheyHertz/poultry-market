@@ -1,5 +1,6 @@
  /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "standalone",
   images: {
     unoptimized: true,
     // `images.domains` is deprecated — use explicit remotePatterns instead.
