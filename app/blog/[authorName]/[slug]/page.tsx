@@ -530,6 +530,12 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
     <>
       <AdsenseScript />
       <script
+        src="https://quge5.com/88/tag.min.js"
+        data-zone="325249"
+        async
+        data-cfasync="false"
+      />
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
